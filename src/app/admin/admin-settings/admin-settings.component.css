@@ -26,19 +26,22 @@
   overflow: hidden;
 }
 
-:host.theme-dark {
-  --bg: #0b1220;
-  --text: #e5e7eb;
-  --muted: #9aa3b2;
-  --card: #111827;
-  --border: #1f2937;
-  --shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
-  --primary: #6ea8fe;
-  --primary-light: rgba(110, 168, 254, 0.12);
-  --primary-strong: #5a8bdd;
-  --success-light: rgba(16, 185, 129, 0.15);
-  --danger-light: rgba(239, 68, 68, 0.12);
-  --warning-light: rgba(245, 158, 11, 0.12);
+:host-context(body.dark-theme) {
+  --bg: #121212;
+  --text: #e0e0e0;
+  --muted: #888;
+  --card: #1e1e1e;
+  --border: #333;
+  --shadow: 0 2px 12px rgba(0, 0, 0, 0.4);
+  --primary: #bb86fc;
+  --primary-light: rgba(187, 134, 252, 0.15);
+  --primary-strong: #9c64fc;
+  --success: #03dac6;
+  --success-light: rgba(3, 218, 198, 0.15);
+  --danger: #cf6679;
+  --danger-light: rgba(207, 102, 121, 0.15);
+  --warning: #f8b400;
+  --warning-light: rgba(248, 180, 0, 0.15);
 }
 
 /* ========== LAYOUT ========== */
@@ -95,12 +98,29 @@
   background-clip: text;
   color: transparent;
 }
-:host.theme-dark .page-title {
-  background: linear-gradient(135deg, #e5e7eb, #94a3b8);
+
+:host-context(body.dark-theme) .page-title {
+  background: linear-gradient(135deg, #e0e0e0, #a0a0a0);
   -webkit-background-clip: text;
   background-clip: text;
+  color: transparent;
 }
 
+:host-context(body.dark-theme) .toggle-track {
+  background: #555;
+}
+
+:host-context(body.dark-theme) .toast.success {
+  background: #1a3a2a;
+  color: #03dac6;
+  border-left-color: #03dac6;
+}
+
+:host-context(body.dark-theme) .toast.error {
+  background: #3d1a1a;
+  color: #cf6679;
+  border-left-color: #cf6679;
+}
 .page-subtitle {
   margin: 4px 0 0;
   font-size: 13px;
@@ -193,11 +213,6 @@
   border-color: rgba(76, 110, 245, 0.2);
   box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
 }
-:host.theme-dark .card:hover {
-  border-color: rgba(110, 168, 254, 0.2);
-  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
-}
-
 .card summary {
   padding: 18px 20px;
   cursor: pointer;
@@ -346,10 +361,6 @@
 .toggle-switch input:checked + .toggle-track::after {
   transform: translateX(22px);
 }
-:host.theme-dark .toggle-track {
-  background: #374151;
-}
-
 /* ========== RANGE SLIDER ========== */
 .slider-control {
   display: flex;

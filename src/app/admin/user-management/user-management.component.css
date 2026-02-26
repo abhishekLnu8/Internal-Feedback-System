@@ -33,11 +33,24 @@
   --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
+:host-context(body.dark-theme) {
+  --bg-primary: #121212;
+  --bg-card: #1e1e1e;
+  --text-primary: #e0e0e0;
+  --text-secondary: #b0b0b0;
+  --text-muted: #777;
+  --border-color: #333;
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.2);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 10px 30px rgba(0, 0, 0, 0.4);
+  --shadow-xl: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
 /* Background */
 .user-bg {
   position: fixed;
   inset: 0;
-  background: #ffffff;
+  background: var(--bg-primary);
   z-index: -1;
 }
 
@@ -57,6 +70,43 @@
   font-weight: 800;
   color: var(--text-primary);
   letter-spacing: -0.02em;
+}
+
+/* Filters row */
+.user-filters {
+  flex-wrap: wrap;
+}
+
+/* Role filter dropdown */
+.role-filter-wrap {
+  display: flex;
+  align-items: center;
+}
+
+.role-filter-select {
+  appearance: none;
+  -webkit-appearance: none;
+  background: var(--bg-card) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 20 20' fill='%236b7280'%3E%3Cpath fill-rule='evenodd' d='M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z' clip-rule='evenodd'/%3E%3C/svg%3E") no-repeat right 1rem center;
+  border: 2px solid var(--border-color);
+  border-radius: 50px;
+  padding: 0.72rem 2.75rem 0.72rem 1.25rem;
+  font-size: 0.95rem;
+  color: var(--text-primary);
+  cursor: pointer;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+  min-width: 150px;
+  font-weight: 500;
+}
+
+.role-filter-select:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 4px rgba(124, 58, 237, 0.1), var(--shadow-md);
+}
+
+.role-filter-select:hover {
+  border-color: #d1d5db;
 }
 
 /* Search */
@@ -125,7 +175,7 @@
   cursor: pointer;
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   overflow: hidden;
-  border: 2px solid #e5e7eb;
+  border: 2px solid var(--border-color);
 }
 
 /* Inactive User Card - Fade Red */
@@ -260,7 +310,7 @@
   justify-content: center;
   font-size: 2.5rem;
   font-weight: 900;
-  color: #fef08a;
+  color: #1e1b4b;
   background: var(--gradient-primary);
   box-shadow: 0 12px 28px rgba(124, 58, 237, 0.35), 0 0 0 4px rgba(255, 255, 255, 0.8), 0 0 0 6px rgba(124, 58, 237, 0.15);
   position: relative;
@@ -278,21 +328,21 @@
 
 .avatar[data-role="Admin"] {
   background: var(--gradient-warning);
-  color: #fef3c7;
+  color: #78350f;
   box-shadow: 0 12px 28px rgba(245, 158, 11, 0.35), 0 0 0 4px rgba(255, 255, 255, 0.8), 0 0 0 6px rgba(245, 158, 11, 0.15);
   text-shadow: 0 2px 8px rgba(0, 0, 0, 0.35), 0 0 20px rgba(254, 243, 199, 0.4);
 }
 
 .avatar[data-role="Manager"] {
   background: var(--gradient-info);
-  color: #dbeafe;
+  color: #1e3a5f;
   box-shadow: 0 12px 28px rgba(59, 130, 246, 0.35), 0 0 0 4px rgba(255, 255, 255, 0.8), 0 0 0 6px rgba(59, 130, 246, 0.15);
   text-shadow: 0 2px 8px rgba(0, 0, 0, 0.35), 0 0 20px rgba(219, 234, 254, 0.4);
 }
 
 .avatar[data-role="Employee"] {
   background: var(--gradient-success);
-  color: #d1fae5;
+  color: #064e3b;
   box-shadow: 0 12px 28px rgba(16, 185, 129, 0.35), 0 0 0 4px rgba(255, 255, 255, 0.8), 0 0 0 6px rgba(16, 185, 129, 0.15);
   text-shadow: 0 2px 8px rgba(0, 0, 0, 0.35), 0 0 20px rgba(209, 250, 229, 0.4);
 }
@@ -544,4 +594,57 @@
     width: 100%;
     height: 1px;
   }
+}
+
+/* ===== DARK MODE ===== */
+:host-context(body.dark-theme) .user-card.inactive {
+  background: linear-gradient(135deg, rgba(50, 20, 20, 0.95), rgba(30, 30, 30, 0.95));
+  border: 2px solid rgba(207, 102, 121, 0.3);
+}
+
+:host-context(body.dark-theme) .user-card:hover {
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(187, 134, 252, 0.2);
+  border-color: #bb86fc;
+}
+
+:host-context(body.dark-theme) .user-card.inactive:hover {
+  border-color: rgba(207, 102, 121, 0.5);
+  background: linear-gradient(135deg, rgba(50, 20, 20, 1), rgba(30, 30, 30, 1));
+  box-shadow: 0 20px 40px rgba(207, 102, 121, 0.15);
+}
+
+:host-context(body.dark-theme) .user-card.inactive:hover::before {
+  background: linear-gradient(90deg, #cf6679, #b00020);
+}
+
+:host-context(body.dark-theme) .user-card::after {
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.05), transparent);
+}
+
+:host-context(body.dark-theme) .search-input {
+  color: #e0e0e0;
+}
+
+:host-context(body.dark-theme) .search-clear {
+  background: #252525;
+  color: #b0b0b0;
+}
+
+:host-context(body.dark-theme) .search-clear:hover {
+  background: #333;
+  color: #e0e0e0;
+}
+
+:host-context(body.dark-theme) .role-filter-select {
+  background-color: #1e1e1e;
+  color: #e0e0e0;
+  border-color: #333;
+}
+
+:host-context(body.dark-theme) .icon-item:hover {
+  background: #f0f7ff;
+}
+
+:host-context(body.dark-theme) .card-action {
+  background: linear-gradient(135deg, #bb86fc, #03dac6);
 }

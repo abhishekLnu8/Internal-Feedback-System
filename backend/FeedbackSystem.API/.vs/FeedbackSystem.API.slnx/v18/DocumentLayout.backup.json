@@ -3,40 +3,12 @@
   "WorkspaceRootPath": "C:\\Abhishek\\Final_Project\\cts_feedback_project\\backend\\FeedbackSystem.API\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{89092F96-B5E4-F7C8-1ED1-09030DC08FB7}|FeedbackSystem.API\\FeedbackSystem.API.csproj|c:\\abhishek\\final_project\\cts_feedback_project\\backend\\feedbacksystem.api\\feedbacksystem.api\\entities\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{89092F96-B5E4-F7C8-1ED1-09030DC08FB7}|FeedbackSystem.API\\FeedbackSystem.API.csproj|solutionrelative:feedbacksystem.api\\entities\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{89092F96-B5E4-F7C8-1ED1-09030DC08FB7}|FeedbackSystem.API\\FeedbackSystem.API.csproj|c:\\abhishek\\final_project\\cts_feedback_project\\backend\\feedbacksystem.api\\feedbacksystem.api\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89092F96-B5E4-F7C8-1ED1-09030DC08FB7}|FeedbackSystem.API\\FeedbackSystem.API.csproj|solutionrelative:feedbacksystem.api\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{89092F96-B5E4-F7C8-1ED1-09030DC08FB7}|FeedbackSystem.API\\FeedbackSystem.API.csproj|c:\\abhishek\\final_project\\cts_feedback_project\\backend\\feedbacksystem.api\\feedbacksystem.api\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{89092F96-B5E4-F7C8-1ED1-09030DC08FB7}|FeedbackSystem.API\\FeedbackSystem.API.csproj|solutionrelative:feedbacksystem.api\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{89092F96-B5E4-F7C8-1ED1-09030DC08FB7}|FeedbackSystem.API\\FeedbackSystem.API.csproj|c:\\abhishek\\final_project\\cts_feedback_project\\backend\\feedbacksystem.api\\feedbacksystem.api\\entities\\badge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{89092F96-B5E4-F7C8-1ED1-09030DC08FB7}|FeedbackSystem.API\\FeedbackSystem.API.csproj|solutionrelative:feedbacksystem.api\\entities\\badge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{89092F96-B5E4-F7C8-1ED1-09030DC08FB7}|FeedbackSystem.API\\FeedbackSystem.API.csproj|c:\\abhishek\\final_project\\cts_feedback_project\\backend\\feedbacksystem.api\\feedbacksystem.api\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{89092F96-B5E4-F7C8-1ED1-09030DC08FB7}|FeedbackSystem.API\\FeedbackSystem.API.csproj|solutionrelative:feedbacksystem.api\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{89092F96-B5E4-F7C8-1ED1-09030DC08FB7}|FeedbackSystem.API\\FeedbackSystem.API.csproj|c:\\abhishek\\final_project\\cts_feedback_project\\backend\\feedbacksystem.api\\feedbacksystem.api\\entities\\feedbackreview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{89092F96-B5E4-F7C8-1ED1-09030DC08FB7}|FeedbackSystem.API\\FeedbackSystem.API.csproj|solutionrelative:feedbacksystem.api\\entities\\feedbackreview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{89092F96-B5E4-F7C8-1ED1-09030DC08FB7}|FeedbackSystem.API\\FeedbackSystem.API.csproj|c:\\abhishek\\final_project\\cts_feedback_project\\backend\\feedbacksystem.api\\feedbacksystem.api\\entities\\feedback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{89092F96-B5E4-F7C8-1ED1-09030DC08FB7}|FeedbackSystem.API\\FeedbackSystem.API.csproj|solutionrelative:feedbacksystem.api\\entities\\feedback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{89092F96-B5E4-F7C8-1ED1-09030DC08FB7}|FeedbackSystem.API\\FeedbackSystem.API.csproj|c:\\abhishek\\final_project\\cts_feedback_project\\backend\\feedbacksystem.api\\feedbacksystem.api\\entities\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{89092F96-B5E4-F7C8-1ED1-09030DC08FB7}|FeedbackSystem.API\\FeedbackSystem.API.csproj|solutionrelative:feedbacksystem.api\\entities\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{89092F96-B5E4-F7C8-1ED1-09030DC08FB7}|FeedbackSystem.API\\FeedbackSystem.API.csproj|c:\\abhishek\\final_project\\cts_feedback_project\\backend\\feedbacksystem.api\\feedbacksystem.api\\entities\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{89092F96-B5E4-F7C8-1ED1-09030DC08FB7}|FeedbackSystem.API\\FeedbackSystem.API.csproj|solutionrelative:feedbacksystem.api\\entities\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{89092F96-B5E4-F7C8-1ED1-09030DC08FB7}|FeedbackSystem.API\\FeedbackSystem.API.csproj|c:\\abhishek\\final_project\\cts_feedback_project\\backend\\feedbacksystem.api\\feedbacksystem.api\\entities\\recognition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{89092F96-B5E4-F7C8-1ED1-09030DC08FB7}|FeedbackSystem.API\\FeedbackSystem.API.csproj|solutionrelative:feedbacksystem.api\\entities\\recognition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{89092F96-B5E4-F7C8-1ED1-09030DC08FB7}|FeedbackSystem.API\\FeedbackSystem.API.csproj|c:\\abhishek\\final_project\\cts_feedback_project\\backend\\feedbacksystem.api\\feedbacksystem.api\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89092F96-B5E4-F7C8-1ED1-09030DC08FB7}|FeedbackSystem.API\\FeedbackSystem.API.csproj|solutionrelative:feedbacksystem.api\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -51,118 +23,27 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Role.cs",
-              "DocumentMoniker": "C:\\Abhishek\\Final_Project\\cts_feedback_project\\backend\\FeedbackSystem.API\\FeedbackSystem.API\\Entities\\Role.cs",
-              "RelativeDocumentMoniker": "FeedbackSystem.API\\Entities\\Role.cs",
-              "ToolTip": "C:\\Abhishek\\Final_Project\\cts_feedback_project\\backend\\FeedbackSystem.API\\FeedbackSystem.API\\Entities\\Role.cs",
-              "RelativeToolTip": "FeedbackSystem.API\\Entities\\Role.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Abhishek\\Final_Project\\cts_feedback_project\\backend\\FeedbackSystem.API\\FeedbackSystem.API\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "FeedbackSystem.API\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Abhishek\\Final_Project\\cts_feedback_project\\backend\\FeedbackSystem.API\\FeedbackSystem.API\\Services\\AuthService.cs",
+              "RelativeToolTip": "FeedbackSystem.API\\Services\\AuthService.cs",
+              "ViewState": "AgIAAJkAAAAAAAAAAAAowEIAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-23T16:35:36.394Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Recognition.cs",
-              "DocumentMoniker": "C:\\Abhishek\\Final_Project\\cts_feedback_project\\backend\\FeedbackSystem.API\\FeedbackSystem.API\\Entities\\Recognition.cs",
-              "RelativeDocumentMoniker": "FeedbackSystem.API\\Entities\\Recognition.cs",
-              "ToolTip": "C:\\Abhishek\\Final_Project\\cts_feedback_project\\backend\\FeedbackSystem.API\\FeedbackSystem.API\\Entities\\Recognition.cs",
-              "RelativeToolTip": "FeedbackSystem.API\\Entities\\Recognition.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-23T16:32:04.791Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Notification.cs",
-              "DocumentMoniker": "C:\\Abhishek\\Final_Project\\cts_feedback_project\\backend\\FeedbackSystem.API\\FeedbackSystem.API\\Entities\\Notification.cs",
-              "RelativeDocumentMoniker": "FeedbackSystem.API\\Entities\\Notification.cs",
-              "ToolTip": "C:\\Abhishek\\Final_Project\\cts_feedback_project\\backend\\FeedbackSystem.API\\FeedbackSystem.API\\Entities\\Notification.cs",
-              "RelativeToolTip": "FeedbackSystem.API\\Entities\\Notification.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-23T16:30:51.979Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "FeedbackReview.cs",
-              "DocumentMoniker": "C:\\Abhishek\\Final_Project\\cts_feedback_project\\backend\\FeedbackSystem.API\\FeedbackSystem.API\\Entities\\FeedbackReview.cs",
-              "RelativeDocumentMoniker": "FeedbackSystem.API\\Entities\\FeedbackReview.cs",
-              "ToolTip": "C:\\Abhishek\\Final_Project\\cts_feedback_project\\backend\\FeedbackSystem.API\\FeedbackSystem.API\\Entities\\FeedbackReview.cs",
-              "RelativeToolTip": "FeedbackSystem.API\\Entities\\FeedbackReview.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAATAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-23T16:28:12.367Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Feedback.cs",
-              "DocumentMoniker": "C:\\Abhishek\\Final_Project\\cts_feedback_project\\backend\\FeedbackSystem.API\\FeedbackSystem.API\\Entities\\Feedback.cs",
-              "RelativeDocumentMoniker": "FeedbackSystem.API\\Entities\\Feedback.cs",
-              "ToolTip": "C:\\Abhishek\\Final_Project\\cts_feedback_project\\backend\\FeedbackSystem.API\\FeedbackSystem.API\\Entities\\Feedback.cs",
-              "RelativeToolTip": "FeedbackSystem.API\\Entities\\Feedback.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAUAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-23T16:24:16.733Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Department.cs",
-              "DocumentMoniker": "C:\\Abhishek\\Final_Project\\cts_feedback_project\\backend\\FeedbackSystem.API\\FeedbackSystem.API\\Entities\\Department.cs",
-              "RelativeDocumentMoniker": "FeedbackSystem.API\\Entities\\Department.cs",
-              "ToolTip": "C:\\Abhishek\\Final_Project\\cts_feedback_project\\backend\\FeedbackSystem.API\\FeedbackSystem.API\\Entities\\Department.cs",
-              "RelativeToolTip": "FeedbackSystem.API\\Entities\\Department.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAA0AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-23T16:19:47.845Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Category.cs",
-              "DocumentMoniker": "C:\\Abhishek\\Final_Project\\cts_feedback_project\\backend\\FeedbackSystem.API\\FeedbackSystem.API\\Entities\\Category.cs",
-              "RelativeDocumentMoniker": "FeedbackSystem.API\\Entities\\Category.cs",
-              "ToolTip": "C:\\Abhishek\\Final_Project\\cts_feedback_project\\backend\\FeedbackSystem.API\\FeedbackSystem.API\\Entities\\Category.cs",
-              "RelativeToolTip": "FeedbackSystem.API\\Entities\\Category.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-23T16:22:33.222Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Badge.cs",
-              "DocumentMoniker": "C:\\Abhishek\\Final_Project\\cts_feedback_project\\backend\\FeedbackSystem.API\\FeedbackSystem.API\\Entities\\Badge.cs",
-              "RelativeDocumentMoniker": "FeedbackSystem.API\\Entities\\Badge.cs",
-              "ToolTip": "C:\\Abhishek\\Final_Project\\cts_feedback_project\\backend\\FeedbackSystem.API\\FeedbackSystem.API\\Entities\\Badge.cs",
-              "RelativeToolTip": "FeedbackSystem.API\\Entities\\Badge.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-23T16:22:15.7Z",
+              "WhenOpened": "2026-02-25T17:25:08.075Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "User.cs",
-              "DocumentMoniker": "C:\\Abhishek\\Final_Project\\cts_feedback_project\\backend\\FeedbackSystem.API\\FeedbackSystem.API\\Entities\\User.cs",
-              "RelativeDocumentMoniker": "FeedbackSystem.API\\Entities\\User.cs",
-              "ToolTip": "C:\\Abhishek\\Final_Project\\cts_feedback_project\\backend\\FeedbackSystem.API\\FeedbackSystem.API\\Entities\\User.cs",
-              "RelativeToolTip": "FeedbackSystem.API\\Entities\\User.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAqwBUAAAAAAAAAAAAAAA==",
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Abhishek\\Final_Project\\cts_feedback_project\\backend\\FeedbackSystem.API\\FeedbackSystem.API\\Services\\IAuthService.cs",
+              "RelativeDocumentMoniker": "FeedbackSystem.API\\Services\\IAuthService.cs",
+              "ToolTip": "C:\\Abhishek\\Final_Project\\cts_feedback_project\\backend\\FeedbackSystem.API\\FeedbackSystem.API\\Services\\IAuthService.cs",
+              "RelativeToolTip": "FeedbackSystem.API\\Services\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-23T16:20:59.073Z",
+              "WhenOpened": "2026-02-25T17:25:01.143Z",
               "EditorCaption": ""
             }
           ]

@@ -1,16 +1,15 @@
 
-import { Component, HostListener, inject } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { AuthService } from '../../core/services/auth.service';
 import {
   Router,
-  NavigationEnd,
   RouterOutlet,
   RouterLink,
   RouterLinkActive
 } from '@angular/router';
-import { filter } from 'rxjs/operators';
 import Swal from 'sweetalert2';
+import { ThemeService } from '../../core/services/theme.service';
 
 @Component({
   selector: 'app-admin-layout',
@@ -20,25 +19,19 @@ import Swal from 'sweetalert2';
   styleUrls: ['./admin-layout.component.css']
 })
 export class AdminLayoutComponent {
-  isSidebarOpen = false;
-  auth= inject(AuthService);
-  constructor(private router: Router) {
-    // Close sidebar on each route change (mobile-like UX on all screens)
-    this.router.events
-      .pipe(filter((e): e is NavigationEnd => e instanceof NavigationEnd))
-      .subscribe(() => {
-        this.isSidebarOpen = false;
-      });
+  auth = inject(AuthService);
+
+  constructor(private router: Router, private themeService: ThemeService) {}
+
+  toggleTheme() {
+    this.themeService.toggleTheme();
   }
 
-  toggleSidebar(): void {
-    this.isSidebarOpen = !this.isSidebarOpen;
+  isDarkMode() {
+    return this.themeService.isDarkMode();
   }
 
-  closeSidebar(): void {
-    this.isSidebarOpen = false;
-  }
-  logout() :void{
+  logout(): void {
     Swal.fire({
       title: 'Logout Confirmation',
       text: 'Do you want to logout?',
@@ -63,10 +56,5 @@ export class AdminLayoutComponent {
         });
       }
     });
-  }
-
-  @HostListener('document:keydown.escape')
-  onEsc(): void {
-    this.isSidebarOpen = false;
   }
 }
