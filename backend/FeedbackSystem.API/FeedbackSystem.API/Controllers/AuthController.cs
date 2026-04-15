@@ -1,4 +1,4 @@
-﻿using FeedbackSystem.API.DTOs;
+using FeedbackSystem.API.DTOs;
 using FeedbackSystem.API.Services;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
@@ -32,7 +32,7 @@ public class AuthController : ControllerBase
         return CreatedAtAction(nameof(Register), new { id = user.UserId }, user);
     }
 
-    // ✅ Public registration endpoint - No authentication required
+    // Public registration endpoint - No authentication required
     // Role is always forced to "Employee" regardless of input
     [HttpPost("register-public")]
     [AllowAnonymous]
@@ -49,7 +49,7 @@ public class AuthController : ControllerBase
         }
     }
 
-    // ✅ Manager public registration endpoint - No authentication required
+    // Manager public registration endpoint - No authentication required
     // Role is always forced to "Manager" regardless of input
     [HttpPost("register-manager")]
     [AllowAnonymous]

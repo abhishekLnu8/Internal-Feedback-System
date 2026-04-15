@@ -1,4 +1,4 @@
-﻿using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations;
 
 namespace FeedbackSystem.API.DTOs;
 
@@ -42,7 +42,7 @@ public record ProfileReadDto(
     DateTime CreatedAt
 );
 
-// ✅ User statistics
+// User statistics
 public record UserStatsDto(
     int TotalUsers,
     int ActiveUsers,

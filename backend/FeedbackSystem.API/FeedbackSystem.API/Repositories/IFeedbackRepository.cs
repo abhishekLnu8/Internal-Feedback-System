@@ -10,6 +10,9 @@ namespace FeedbackSystem.API.Repositories
     //get fb from db 
     Task<List<Feedback>> GetAllFeedbacksAsync(string userId, string? direction, CancellationToken ct);
 
+    //dashboard stats
+    Task<(int Given, int Received, DateTime? LastActivity)> GetFeedbackSummaryStatsAsync(string userId, CancellationToken ct);
+
     Task<(IReadOnlyList<FeedbackItemDto> Items, int Total)> GetGivenAsync(
             string userId, DateTime? from, DateTime? to, string? categoryId, string? search, int page, int pageSize, CancellationToken ct);
 
@@ -21,7 +24,7 @@ namespace FeedbackSystem.API.Repositories
             DateTime? from, DateTime? to, string? categoryId, string? search, string? departmentScopeId,
             string? fromUserId, string? toUserId, int page, int pageSize, CancellationToken ct);
 
-        // ✅ Count-only with same filters
+        // Count-only with same filters
         Task<int> CountAllAsync(
             DateTime? from, DateTime? to, string? categoryId, string? search, string? departmentScopeId,
             string? fromUserId, string? toUserId, CancellationToken ct);
@@ -29,10 +32,10 @@ namespace FeedbackSystem.API.Repositories
         Task<(int Given, int Received, DateTime? LatestGivenAt, DateTime? LatestReceivedAt)> GetSummaryAsync(
             string userId, CancellationToken ct);
 
-        // ✅ Total count across entire system
+        // Total count across entire system
         Task<int> GetTotalCountAsync(CancellationToken ct);
 
-        // ✅ Category statistics
+        // Category statistics
         Task<IReadOnlyList<CategoryStatsDto>> GetByCategoryAsync(
             DateTime? from, DateTime? to, string? departmentScopeId, string? userId, CancellationToken ct);
     }

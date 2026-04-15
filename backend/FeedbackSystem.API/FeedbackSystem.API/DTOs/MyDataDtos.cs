@@ -2,10 +2,7 @@ using System.ComponentModel.DataAnnotations;
 
 namespace FeedbackSystem.API.DTOs;
 
-/// <summary>
-/// Request DTO for employee submitting their own feedback
-/// </summary>
-/// /// Request DTO for employee submitting their own feedback
+// Request DTO for employee submitting their own feedback
 public record MyFeedbackSubmitDto(
     [Required] string ToUserId,
     [Required] string CategoryId,
@@ -13,10 +10,7 @@ public record MyFeedbackSubmitDto(
     bool? IsAnonymous
 );
 
-// <summary>
-/// Result of feedback submission
-/// </summary>
-/// Result of feedback submission
+// Result of feedback submission
 public record MyFeedbackSubmitResultDto(
     int FeedbackId,
     bool Success,
@@ -25,9 +19,8 @@ public record MyFeedbackSubmitResultDto(
 
 
 
-/// <summary>
-/// Request DTO for employee submitting their own recognition
-/// </summary>
+// Request DTO for employee submitting their own recognition
+
 public record MyRecognitionSubmitDto(
     [Required] string ToUserId,
     [Required] string BadgeId,
@@ -42,36 +35,9 @@ public record MyRecognitionResponseDto(
     int Points
 );
 
-/// <summary>
-/// Response DTO for "My Feedback" items
-/// </summary>
-//public record MyFeedbackDto(
-//    int FeedbackId,
-//    string Direction,  // "Given" or "Received"
-//    string OtherUserId,
-//    string OtherUserName,
-//    string CategoryId,
-//    string CategoryName,
-//    string Comments,
-//    bool IsAnonymous,
-//    DateTime CreatedAt
-//);
-//get all 
 
 public record MyFeedbackDto
 {
-  //int FeedbackId,
-  //string Direction,  
-  //string OtherUserId,
-  //string OtherUserName,
-  //string CategoryId,
-  //string CategoryName,
-  //string Comments,
-  //bool IsAnonymous,
-  //DateTime CreatedAt
-
-
-
   public int FeedbackId { get; init; }
   public string? FromUserId { get; init; } // Nullable for anonymity
   public string ToUserId { get; init; } = string.Empty;
@@ -86,24 +52,7 @@ public record MyFeedbackDto
 
 }
 
-/// <summary>
-/// Response DTO for "My Recognition" items
-/// </summary>
-//public record MyRecognitionDto(
-//    int RecognitionId,
-//    string Direction,  // "Given" or "Received"
-//    string OtherUserId,
-//    string OtherUserName,
-//    string BadgeId,
-//    string BadgeName,
-//    int Points,
-//    string Message,
-//    DateTime CreatedAt
-//);
-
-/// <summary>
-/// Summary of user's feedback and recognition stats
-/// </summary>
+// Summary of user's feedback and recognition stats
 public record MySummaryDto(
     int FeedbackGivenCount,
     int FeedbackReceivedCount,
@@ -112,20 +61,12 @@ public record MySummaryDto(
     int TotalPointsGiven,
     int TotalPointsReceived,
     DateTime? LastActivityAt
+
+    
 );
 
 public record MyAllRecognitionItemDto
 {
-  //int RecognitionId,
-  //string FromUserId,
-  //string FromUserName,
-  //string ToUserId,
-  //string ToUserName,
-  //string BadgeId,
-  //string BadgeName,
-  //int Points,
-  //string Message,
-  //DateTime CreatedAt
   public int RecognitionId { get; init; }
   public string FromUserId { get; init; } = string.Empty;
   public string FromUserName { get; init; } = string.Empty;
@@ -140,8 +81,5 @@ public record MyAllRecognitionItemDto
 
 
 
-/// <summary>
-/// Result of recognition submission
-/// </summary>
 
 

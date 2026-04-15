@@ -103,7 +103,7 @@ namespace FeedbackSystem.API.Repositories
             return (items, total);
         }
 
-        // ✅ Count-only (same filters)
+        // Count-only (same filters)
         public Task<int> CountAllAsync(
             DateTime? from, DateTime? to, string? search, string? departmentScopeId,
             string? fromUserId, string? toUserId, CancellationToken ct)
@@ -155,7 +155,7 @@ namespace FeedbackSystem.API.Repositories
             return q;
         }
 
-        // ✅ Category statistics
+        // Category statistics
         public async Task<IReadOnlyList<RecognitionBadgeStatsDto>> GetByBadgeAsync(
             DateTime? from, DateTime? to, string? departmentScopeId, string? userId, CancellationToken ct)
         {
@@ -239,6 +239,26 @@ namespace FeedbackSystem.API.Repositories
       return await query
           .OrderByDescending(r => r.CreatedAt)
           .ToListAsync(ct);
+    }
+
+    public async Task<(int Given, int Received, int PointsGiven, int PointsReceived, DateTime? LastActivity)> GetRecognitionSummaryStatsAsync(string userId, CancellationToken ct)
+    {
+      var given = await _db.Recognitions.CountAsync(r => r.FromUserId == userId, ct);
+      var received = await _db.Recognitions.CountAsync(r => r.ToUserId == userId, ct);
+
+      var pointsGiven = await _db.Recognitions
+          .Where(r => r.FromUserId == userId)
+          .SumAsync(r => (int?)r.Points, ct) ?? 0;
+
+      var pointsReceived = await _db.Recognitions
+          .Where(r => r.ToUserId == userId)
+          .SumAsync(r => (int?)r.Points, ct) ?? 0;
+
+      var lastActivity = await _db.Recognitions
+          .Where(r => r.FromUserId == userId || r.ToUserId == userId)
+          .MaxAsync(r => (DateTime?)r.CreatedAt, ct);
+
+      return (given, received, pointsGiven, pointsReceived, lastActivity);
     }
   }
 }

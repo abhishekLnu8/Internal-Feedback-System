@@ -1,8 +1,7 @@
 namespace FeedbackSystem.API.DTOs;
 
-/// <summary>
-/// Root settings object returned by GET /api/settings
-/// </summary>
+// Root settings object returned by GET /api/settings
+
 public class AppSettingsDto
 {
     public FeedbackSettingsDto FeedbackSettings { get; set; } = new();

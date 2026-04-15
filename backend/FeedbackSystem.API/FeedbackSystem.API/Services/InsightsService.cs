@@ -171,7 +171,7 @@ namespace FeedbackSystem.API.Services
             return await _recognitionRepo.GetByBadgeAsync(filter.From, filter.To, targetDept, filter.UserId, ct);
         }
 
-        // ✅ Parameterless by-category (all data, no filters)
+        // Parameterless by-category (all data, no filters)
         public async Task<IReadOnlyList<CategoryStatsDto>> GetFeedbackByCategoryAsync(CancellationToken ct)
         {
             return await _feedbackRepo.GetByCategoryAsync(null, null, null, null, ct);

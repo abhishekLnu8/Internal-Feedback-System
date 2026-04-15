@@ -2,9 +2,7 @@ using FeedbackSystem.API.DTOs;
 
 namespace FeedbackSystem.API.Services;
 
-/// <summary>
-/// Service for employee's personal feedback and recognition data
-/// </summary>
+// Service for employee's personal feedback and recognition data
 public interface IMyDataService
 {
     // Feedback

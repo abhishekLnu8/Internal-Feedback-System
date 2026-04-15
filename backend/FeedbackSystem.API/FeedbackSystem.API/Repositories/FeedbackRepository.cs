@@ -110,7 +110,7 @@ namespace FeedbackSystem.API.Repositories
       return (items, total);
     }
 
-    // ✅ Count-only (same filters, no projection/paging)
+    // Count-only (same filters, no projection/paging)
     public Task<int> CountAllAsync(
         DateTime? from, DateTime? to, string? categoryId, string? search, string? departmentScopeId,
         string? fromUserId, string? toUserId, CancellationToken ct)
@@ -163,11 +163,11 @@ namespace FeedbackSystem.API.Repositories
       return q;
     }
 
-    // ✅ Total count across entire system
+    // Total count across entire system
     public Task<int> GetTotalCountAsync(CancellationToken ct) =>
         _db.Feedbacks.CountAsync(ct);
 
-    // ✅ Category statistics
+    // Category statistics
     public async Task<IReadOnlyList<CategoryStatsDto>> GetByCategoryAsync(
         DateTime? from, DateTime? to, string? departmentScopeId, string? userId, CancellationToken ct)
     {
@@ -215,6 +215,19 @@ namespace FeedbackSystem.API.Repositories
       return await query.OrderByDescending(f => f.CreatedAt).ToListAsync(ct);
 
 
+    }
+
+    public async Task<(int Given, int Received, DateTime? LastActivity)> GetFeedbackSummaryStatsAsync(string userId, CancellationToken ct)
+    {
+      var given = await _db.Feedbacks.CountAsync(f => f.FromUserId == userId, ct);
+      var received = await _db.Feedbacks.CountAsync(f => f.ToUserId == userId, ct);
+
+      // Optimized: MaxAsync is much faster than OrderBy.FirstOrDefault for getting the latest date!
+      var lastActivity = await _db.Feedbacks
+          .Where(f => f.FromUserId == userId || f.ToUserId == userId)
+          .MaxAsync(f => (DateTime?)f.CreatedAt, ct);
+
+      return (given, received, lastActivity);
     }
   }
 }

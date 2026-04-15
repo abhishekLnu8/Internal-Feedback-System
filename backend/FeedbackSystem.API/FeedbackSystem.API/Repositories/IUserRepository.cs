@@ -1,9 +1,9 @@
-﻿using FeedbackSystem.API.Entities;
+using FeedbackSystem.API.Entities;
 
 namespace FeedbackSystem.API.Repositories;
 
 public interface IUserRepository
-{
+{   
     Task<User?> GetByEmailAsync(string email, CancellationToken ct = default);
     Task<User?> GetByIdAsync(string id, CancellationToken ct = default);
     Task<List<User>> GetAllAsync(CancellationToken ct = default);
@@ -14,14 +14,14 @@ public interface IUserRepository
     Task UpdateAsync(User user, CancellationToken ct = default);
     Task DeleteAsync(User user, CancellationToken ct = default);
     
-    // ✅ Count methods
+    // Count methods
     Task<int> GetTotalCountAsync(CancellationToken ct = default);
     Task<int> GetActiveCountAsync(CancellationToken ct = default);
     
-    // ✅ Helpers for InsightsService
+    // Helpers for InsightsService
     Task<bool> UserExistsAsync(string userId, CancellationToken ct = default);
     Task<string> GetDepartmentIdAsync(string userId, CancellationToken ct = default);
     
-    // ✅ Search
+    // Search
     Task<List<User>> SearchAsync(string query, CancellationToken ct = default);
 }

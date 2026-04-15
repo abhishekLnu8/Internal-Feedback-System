@@ -3,12 +3,20 @@
   "WorkspaceRootPath": "C:\\Abhishek\\Final_Project\\cts_feedback_project\\backend\\FeedbackSystem.API\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{89092F96-B5E4-F7C8-1ED1-09030DC08FB7}|FeedbackSystem.API\\FeedbackSystem.API.csproj|c:\\abhishek\\final_project\\cts_feedback_project\\backend\\feedbacksystem.api\\feedbacksystem.api\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{89092F96-B5E4-F7C8-1ED1-09030DC08FB7}|FeedbackSystem.API\\FeedbackSystem.API.csproj|solutionrelative:feedbacksystem.api\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{89092F96-B5E4-F7C8-1ED1-09030DC08FB7}|FeedbackSystem.API\\FeedbackSystem.API.csproj|c:\\abhishek\\final_project\\cts_feedback_project\\backend\\feedbacksystem.api\\feedbacksystem.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89092F96-B5E4-F7C8-1ED1-09030DC08FB7}|FeedbackSystem.API\\FeedbackSystem.API.csproj|solutionrelative:feedbacksystem.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{89092F96-B5E4-F7C8-1ED1-09030DC08FB7}|FeedbackSystem.API\\FeedbackSystem.API.csproj|c:\\abhishek\\final_project\\cts_feedback_project\\backend\\feedbacksystem.api\\feedbacksystem.api\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{89092F96-B5E4-F7C8-1ED1-09030DC08FB7}|FeedbackSystem.API\\FeedbackSystem.API.csproj|solutionrelative:feedbacksystem.api\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{89092F96-B5E4-F7C8-1ED1-09030DC08FB7}|FeedbackSystem.API\\FeedbackSystem.API.csproj|c:\\abhishek\\final_project\\cts_feedback_project\\backend\\feedbacksystem.api\\feedbacksystem.api\\middleware\\errorhandlermiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89092F96-B5E4-F7C8-1ED1-09030DC08FB7}|FeedbackSystem.API\\FeedbackSystem.API.csproj|solutionrelative:feedbacksystem.api\\middleware\\errorhandlermiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89092F96-B5E4-F7C8-1ED1-09030DC08FB7}|FeedbackSystem.API\\FeedbackSystem.API.csproj|c:\\abhishek\\final_project\\cts_feedback_project\\backend\\feedbacksystem.api\\feedbacksystem.api\\services\\activityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89092F96-B5E4-F7C8-1ED1-09030DC08FB7}|FeedbackSystem.API\\FeedbackSystem.API.csproj|solutionrelative:feedbacksystem.api\\services\\activityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89092F96-B5E4-F7C8-1ED1-09030DC08FB7}|FeedbackSystem.API\\FeedbackSystem.API.csproj|c:\\abhishek\\final_project\\cts_feedback_project\\backend\\feedbacksystem.api\\feedbacksystem.api\\controllers\\activitycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89092F96-B5E4-F7C8-1ED1-09030DC08FB7}|FeedbackSystem.API\\FeedbackSystem.API.csproj|solutionrelative:feedbacksystem.api\\controllers\\activitycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -23,28 +31,51 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "AuthService.cs",
-              "DocumentMoniker": "C:\\Abhishek\\Final_Project\\cts_feedback_project\\backend\\FeedbackSystem.API\\FeedbackSystem.API\\Services\\AuthService.cs",
-              "RelativeDocumentMoniker": "FeedbackSystem.API\\Services\\AuthService.cs",
-              "ToolTip": "C:\\Abhishek\\Final_Project\\cts_feedback_project\\backend\\FeedbackSystem.API\\FeedbackSystem.API\\Services\\AuthService.cs",
-              "RelativeToolTip": "FeedbackSystem.API\\Services\\AuthService.cs",
-              "ViewState": "AgIAAJkAAAAAAAAAAAAowEIAAAAeAAAAAAAAAA==",
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Abhishek\\Final_Project\\cts_feedback_project\\backend\\FeedbackSystem.API\\FeedbackSystem.API\\Program.cs",
+              "RelativeDocumentMoniker": "FeedbackSystem.API\\Program.cs",
+              "ToolTip": "C:\\Abhishek\\Final_Project\\cts_feedback_project\\backend\\FeedbackSystem.API\\FeedbackSystem.API\\Program.cs",
+              "RelativeToolTip": "FeedbackSystem.API\\Program.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-25T17:25:08.075Z",
+              "WhenOpened": "2026-03-13T04:57:58.159Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "IAuthService.cs",
-              "DocumentMoniker": "C:\\Abhishek\\Final_Project\\cts_feedback_project\\backend\\FeedbackSystem.API\\FeedbackSystem.API\\Services\\IAuthService.cs",
-              "RelativeDocumentMoniker": "FeedbackSystem.API\\Services\\IAuthService.cs",
-              "ToolTip": "C:\\Abhishek\\Final_Project\\cts_feedback_project\\backend\\FeedbackSystem.API\\FeedbackSystem.API\\Services\\IAuthService.cs",
-              "RelativeToolTip": "FeedbackSystem.API\\Services\\IAuthService.cs",
+              "Title": "ErrorHandlerMiddleware.cs",
+              "DocumentMoniker": "C:\\Abhishek\\Final_Project\\cts_feedback_project\\backend\\FeedbackSystem.API\\FeedbackSystem.API\\Middleware\\ErrorHandlerMiddleware.cs",
+              "RelativeDocumentMoniker": "FeedbackSystem.API\\Middleware\\ErrorHandlerMiddleware.cs",
+              "ToolTip": "C:\\Abhishek\\Final_Project\\cts_feedback_project\\backend\\FeedbackSystem.API\\FeedbackSystem.API\\Middleware\\ErrorHandlerMiddleware.cs",
+              "RelativeToolTip": "FeedbackSystem.API\\Middleware\\ErrorHandlerMiddleware.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-25T17:25:01.143Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-13T04:57:26.941Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ActivityService.cs",
+              "DocumentMoniker": "C:\\Abhishek\\Final_Project\\cts_feedback_project\\backend\\FeedbackSystem.API\\FeedbackSystem.API\\Services\\ActivityService.cs",
+              "RelativeDocumentMoniker": "FeedbackSystem.API\\Services\\ActivityService.cs",
+              "ToolTip": "C:\\Abhishek\\Final_Project\\cts_feedback_project\\backend\\FeedbackSystem.API\\FeedbackSystem.API\\Services\\ActivityService.cs",
+              "RelativeToolTip": "FeedbackSystem.API\\Services\\ActivityService.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T04:56:39.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ActivityController.cs",
+              "DocumentMoniker": "C:\\Abhishek\\Final_Project\\cts_feedback_project\\backend\\FeedbackSystem.API\\FeedbackSystem.API\\Controllers\\ActivityController.cs",
+              "RelativeDocumentMoniker": "FeedbackSystem.API\\Controllers\\ActivityController.cs",
+              "ToolTip": "C:\\Abhishek\\Final_Project\\cts_feedback_project\\backend\\FeedbackSystem.API\\FeedbackSystem.API\\Controllers\\ActivityController.cs",
+              "RelativeToolTip": "FeedbackSystem.API\\Controllers\\ActivityController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T04:55:16.401Z"
             }
           ]
         }

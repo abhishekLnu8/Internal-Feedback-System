@@ -238,7 +238,7 @@ export class BadgeManagementComponent implements OnInit {
     return ic.startsWith('bi ') ? ic : `bi ${ic}`;
   }
 
-  /** Returns the raw emoji/text value for display in the circle. */
+  /* Returns the raw emoji/text value for display in the circle. */
   getEmojiValue(iconClass: string | null | undefined): string {
     return (iconClass || '⭐').trim();
   }

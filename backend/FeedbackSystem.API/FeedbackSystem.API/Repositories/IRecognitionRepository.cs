@@ -11,6 +11,11 @@ namespace FeedbackSystem.API.Repositories
     Task<string> GetBadgeNameAsync(string badgeId, CancellationToken ct);
     Task AddRecognitionAsync(Recognition recognition, CancellationToken ct);
     Task<List<Recognition>> GetUserRecognitionsAsync(string userId, string? direction, CancellationToken ct);
+
+   
+
+    Task<(int Given, int Received, int PointsGiven, int PointsReceived, DateTime? LastActivity)> GetRecognitionSummaryStatsAsync(string userId, CancellationToken ct);
+
     Task<(IReadOnlyList<RecognitionItemDto> Items, int Total)> GetGivenAsync(
             string userId, DateTime? from, DateTime? to, string? search, int page, int pageSize, CancellationToken ct);
 
@@ -22,7 +27,7 @@ namespace FeedbackSystem.API.Repositories
             DateTime? from, DateTime? to, string? search, string? departmentScopeId,
             string? fromUserId, string? toUserId, int page, int pageSize, CancellationToken ct);
 
-        // ✅ Count-only with same filters
+        // Count-only with same filters
         Task<int> CountAllAsync(
             DateTime? from, DateTime? to, string? search, string? departmentScopeId,
             string? fromUserId, string? toUserId, CancellationToken ct);
@@ -30,10 +35,10 @@ namespace FeedbackSystem.API.Repositories
         Task<(int Given, int Received, DateTime? LatestGivenAt, DateTime? LatestReceivedAt)> GetSummaryAsync(
             string userId, CancellationToken ct);
 
-        // ✅ Total count across entire system
+        // Total count across entire system
         Task<int> GetTotalCountAsync(CancellationToken ct);
 
-        // ✅ Badge statistics
+        // Badge statistics
         Task<IReadOnlyList<RecognitionBadgeStatsDto>> GetByBadgeAsync(
             DateTime? from, DateTime? to, string? departmentScopeId, string? userId, CancellationToken ct);
     }

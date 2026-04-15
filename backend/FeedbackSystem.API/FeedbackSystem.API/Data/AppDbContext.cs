@@ -1,4 +1,4 @@
-﻿using Microsoft.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore;
 using FeedbackSystem.API.Entities;
 
 namespace FeedbackSystem.API.Data;
@@ -71,7 +71,7 @@ public class AppDbContext : DbContext
              .OnDelete(DeleteBehavior.Restrict)
              .HasConstraintName("FK_Users_Roles");
 
-            // ✅ NEW: User → Department (many-to-one)
+            // NEW: User → Department (many-to-one)
             e.HasOne(x => x.Department)
              .WithMany(d => d.Users)
              .HasForeignKey(x => x.DepartmentId)
@@ -182,7 +182,7 @@ public class AppDbContext : DbContext
              .OnDelete(DeleteBehavior.Restrict)
              .HasConstraintName("FK_Recognition_ToUser");
 
-            // ✅ Badge relationship (replaces Category)
+            // Badge relationship (replaces Category)
             e.HasOne(x => x.Badge)
              .WithMany(b => b.Recognitions)
              .HasForeignKey(x => x.BadgeId)

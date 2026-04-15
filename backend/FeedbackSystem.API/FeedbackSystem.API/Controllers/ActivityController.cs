@@ -6,11 +6,13 @@ using Microsoft.AspNetCore.Mvc;
 namespace FeedbackSystem.API.Controllers;
 
 [ApiController]
+// Attribute routing
 [Route("api/activity")]
 [AllowAnonymous]
 public class ActivityController : ControllerBase
 {
     private readonly IActivityService _service;
+
 
     public ActivityController(IActivityService service) => _service = service;
 

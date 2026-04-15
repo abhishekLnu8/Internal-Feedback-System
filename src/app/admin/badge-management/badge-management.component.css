@@ -1,6 +1,4 @@
-/* ===========================
-   Root tokens
-   =========================== */
+/* Root tokens */
 :root {
   --ink: #0f172a;
   --ink-soft: #334155;
@@ -23,9 +21,7 @@
 
 :host { display: block; }
 
-/* ===========================
-   Background layer
-   =========================== */
+/* Background layer */
 .badge-bg {
   position: fixed;
   inset: 0;
